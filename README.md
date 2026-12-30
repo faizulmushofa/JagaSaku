@@ -5,6 +5,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL%20Ready-3FCF8E?logo=supabase&logoColor=white)](https://supabase.com/)
 [![Platform](https://img.shields.io/badge/Platform-Android%20First-3DDC84?logo=android&logoColor=white)](https://www.android.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
 
@@ -242,4 +243,4 @@ JagaSaku/
 
 ## [LICENSE]
 
-Belum ditentukan.
+Didistribusikan di bawah lisensi [**MIT**](LICENSE). Silakan gunakan, modifikasi, atau bagikan secara bebas dengan tetap mencantumkan atribusi dan pemberitahuan hak cipta asli (`Faizul Mushofa`).
