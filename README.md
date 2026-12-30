@@ -92,21 +92,6 @@ Aplikasi memisahkan UI, styling, state React, dan logika bisnis murni (`src/serv
 
 ---
 
-## [DATABASE SCHEMA]
-
-Migrasi SQL (DDL kosong tanpa seed data) tersedia di `supabase/migrations/`:
-
-| File | Tabel Utama | Fungsi |
-| :--- | :--- | :--- |
-| `001_ai_prompts.sql` | `ai_prompts` | Menyimpan system prompt & aturan gaya bahasa AI secara terisolasi (RLS ketat, server-only). |
-| `002_core_schema.sql` | `profiles`, `accounts`, `pockets`, `transactions`, `chat_sessions`, `chat_messages`, `audit_logs`, `user_settings` | Skema inti keuangan, riwayat percakapan AI, ringkasan konteks user (`ai_context_summary`), dan preferensi pengguna. |
-| `003_ai_training_logs.sql` | `ai_training_logs` | Log anonim pasangan pesan, snapshot konteks, draft prediksi AI, dan draft akhir hasil koreksi user untuk bahan fine-tuning LLM (LoRA/QLoRA) di VPS pribadi. |
-
-> [!IMPORTANT]
-> Pastikan data pribadi (nama, email, nomor HP) dihapus/dianonimkan sebelum mengekspor `ai_training_logs` ke format JSONL untuk fine-tuning.
-
----
-
 ## [SETUP & RUN]
 
 ### 1. Clone & Install Dependencies
@@ -222,22 +207,6 @@ JagaSaku/
 
 > [!TIP]
 > Gunakan restart dengan cache bersih (`npx expo start -c`) setiap kali mengubah nilai `.env` agar bundle Metro memuat konfigurasi terbaru.
-
----
-
-## [ROADMAP]
-
-- [x] Desain bersih Android-first (Sky Blue Clean Light & Dark mode)
-- [x] Chat AI interaktif dengan fallback chain (Gemini → Groq → OpenRouter → offline)
-- [x] Inline markdown renderer untuk balasan AI
-- [x] Grafik tren pengeluaran SVG berbasis transaksi aktual
-- [x] Mode tampilan `Terang`, `Gelap`, dan `Sistem`
-- [x] Skema DDL Supabase (`001`, `002`, `003`)
-- [ ] Sambungkan `@supabase/supabase-js` untuk persistensi Auth, kantong, transaksi, dan riwayat chat
-- [ ] Pindahkan pemanggilan LLM & prompt ke Supabase Edge Functions
-- [ ] Integrasi Vision OCR real untuk foto struk / QRIS di tab `Scan` & chat `AI`
-- [ ] Persistensi `themeMode` dan `settings` ke storage lokal / Supabase
-- [ ] Pipeline ekspor anonim `ai_training_logs` → JSONL untuk fine-tuning model sendiri di VPS
 
 ---
 
