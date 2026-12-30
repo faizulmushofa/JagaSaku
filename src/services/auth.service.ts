@@ -7,7 +7,7 @@ import type {
   RegisterInput,
   ResetPasswordResult,
   StoredMockAccount,
-} from './interfaces/auth';
+} from './contract/auth';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 

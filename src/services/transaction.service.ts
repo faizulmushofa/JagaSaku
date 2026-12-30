@@ -1,8 +1,8 @@
 import { formatRupiah, todayDateKey } from '@/utils/format';
 import { nextId, nowTimeLabel } from '@/utils/id';
 
-import type { JagaSakuState, TransactionResult } from './interfaces/state';
-import type { NewTransactionInput, Transaction } from './interfaces/types';
+import type { JagaSakuState, TransactionResult } from './contract/state';
+import type { NewTransactionInput, Transaction } from './contract/types';
 
 export function applyTransaction(
   state: JagaSakuState,

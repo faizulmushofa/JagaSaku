@@ -1,8 +1,8 @@
 import { formatRupiah, todayDateKey } from '@/utils/format';
 import { nextId, nowTimeLabel } from '@/utils/id';
 
-import type { JagaSakuState } from './interfaces/state';
-import type { Account, BalancesSummary, Pocket, Transaction } from './interfaces/types';
+import type { JagaSakuState } from './contract/state';
+import type { Account, BalancesSummary, Pocket, Transaction } from './contract/types';
 
 export type ChartPeriod = 'Harian' | 'Mingguan' | 'Bulanan';
 

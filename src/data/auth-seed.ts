@@ -1,4 +1,4 @@
-import type { StoredMockAccount } from '@/services/interfaces/auth';
+import type { StoredMockAccount } from '@/services/contract/auth';
 
 // shortcut: mock auth accounts until Supabase Auth is connected.
 export const INITIAL_MOCK_ACCOUNTS: StoredMockAccount[] = [

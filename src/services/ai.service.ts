@@ -1,8 +1,8 @@
 import { formatRupiah, todayDateKey } from '@/utils/format';
 import { nextId } from '@/utils/id';
 
-import type { ParsedAssistantReply } from './interfaces/state';
-import type { AiTone, ChatMessage, DraftItem, Pocket, Transaction } from './interfaces/types';
+import type { ParsedAssistantReply } from './contract/state';
+import type { AiTone, ChatMessage, DraftItem, Pocket, Transaction } from './contract/types';
 import { parseLocalMessage } from './parser.service';
 
 function getToneGuide(aiTone: AiTone): string {

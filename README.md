@@ -185,7 +185,7 @@ JagaSaku/
     │   ├── use-auth.tsx                     # State autentikasi lokal
     │   └── use-color-scheme(.web).ts        # Reactive theme override (Terang/Gelap/Sistem)
     ├── services/                            # Logika bisnis murni (.ts tanpa JSX)
-    │   ├── interfaces/                      # Kontrak tipe (types, state, auth)
+    │   ├── contract/                        # Kontrak tipe (types, state, auth)
     │   ├── ai.service.ts                    # Orchestrator LLM + fallback chain
     │   ├── balance.service.ts               # Hitung saldo, rekonsiliasi & agregasi grafik
     │   ├── transaction.service.ts           # Mutasi & transfer antar kantong

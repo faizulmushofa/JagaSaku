@@ -1,8 +1,8 @@
 import { formatRupiah } from '@/utils/format';
 import { nextId } from '@/utils/id';
 
-import type { JagaSakuState, ParsedAssistantReply } from './interfaces/state';
-import type { ChatMessage, ChatSession } from './interfaces/types';
+import type { JagaSakuState, ParsedAssistantReply } from './contract/state';
+import type { ChatMessage, ChatSession } from './contract/types';
 import { applyTransaction } from './transaction.service';
 
 function syncActiveSession(state: JagaSakuState, messages: ChatMessage[]): JagaSakuState {

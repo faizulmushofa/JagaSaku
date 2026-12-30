@@ -11,7 +11,7 @@ import { getPalette } from '@/constants/theme';
 import { useAuth } from '@/hooks/use-auth';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 import { useJagaSaku } from '@/hooks/use-jagasaku';
-import type { AiTone, ThemeMode } from '@/services/interfaces/types';
+import type { AiTone, ThemeMode } from '@/services/contract/types';
 import { createAkunStyles } from '@/style/akun.style';
 import { createSheetStyles } from '@/style/sheet.style';
 

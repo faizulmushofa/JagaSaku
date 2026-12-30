@@ -15,7 +15,7 @@ import type {
   RegisterInput,
   ResetPasswordResult,
   StoredMockAccount,
-} from '@/services/interfaces/auth';
+} from '@/services/contract/auth';
 
 type AuthContextValue = {
   user: AuthUser | null;

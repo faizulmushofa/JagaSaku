@@ -1,4 +1,4 @@
-import type { JagaSakuState } from '@/services/interfaces/state';
+import type { JagaSakuState } from '@/services/contract/state';
 
 function shiftDays(offsetDays: number): string {
   const d = new Date();

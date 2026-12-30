@@ -16,7 +16,7 @@ import {
   switchChatSession,
   updateDraftPocketInState,
 } from '@/services/chat.service';
-import type { JagaSakuState } from '@/services/interfaces/state';
+import type { JagaSakuState } from '@/services/contract/state';
 import { createPocketInState, removePocketFromState } from '@/services/pocket.service';
 import { setThemePreference } from '@/hooks/use-color-scheme';
 import type {
@@ -25,7 +25,7 @@ import type {
   NewPocketInput,
   NewTransactionInput,
   ThemeMode,
-} from '@/services/interfaces/types';
+} from '@/services/contract/types';
 import { createInitialState } from '@/data/seed';
 import {
   applyPocketTransfer,

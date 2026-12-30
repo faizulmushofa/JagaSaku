@@ -1,8 +1,8 @@
 import { formatRupiah, todayDateKey } from '@/utils/format';
 import { nextId } from '@/utils/id';
 
-import type { ParsedAssistantReply } from './interfaces/state';
-import type { AiTone, DraftItem, Pocket } from './interfaces/types';
+import type { ParsedAssistantReply } from './contract/state';
+import type { AiTone, DraftItem, Pocket } from './contract/types';
 
 const AMOUNT_RE = /(\d+(?:[.,]\d+)?)\s*(jt|juta|rb|ribu|k)?\b/i;
 

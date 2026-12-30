@@ -7,7 +7,7 @@ import { AppSheet } from '@/components/app-sheet';
 import { getPalette } from '@/constants/theme';
 import { useColorScheme } from '@/hooks/use-color-scheme';
 import { useJagaSaku } from '@/hooks/use-jagasaku';
-import type { Transaction } from '@/services/interfaces/types';
+import type { Transaction } from '@/services/contract/types';
 import { createRiwayatStyles } from '@/style/riwayat.style';
 import { createSheetStyles } from '@/style/sheet.style';
 import { formatDateGroupLabel, formatSignedRupiah } from '@/utils/format';
