@@ -1,11 +1,12 @@
 {
   "expo": {
-    "name": "financial-app",
-    "slug": "financial-app",
+    "name": "JagaSaku",
+    "slug": "jagasaku",
+    "description": "Your Personal AI Financial Guardian.",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "financialapp",
+    "scheme": "jagasaku",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
